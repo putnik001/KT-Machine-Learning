@@ -1,0 +1,6 @@
+{
+  "max_len": 48,
+  "alphabet": " abcdefghijklmnopqrstuvwxyz0123456789абвгдежзийклмнопрстуфхцчшщъыьэюя",
+  "out_dim": 128,
+  "min_score": 0.292
+}

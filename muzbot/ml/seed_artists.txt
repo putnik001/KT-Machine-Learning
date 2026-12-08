@@ -1,0 +1,77 @@
+# Исполнители для каталога (по одному в строке). Строки с # игнорируются. Добавляйте своих.
+# Формат: имя  или  имя | страна магазина iTunes (us, ru, gb ...). По умолчанию страна из --country.
+Metallica
+Nirvana
+Queen
+The Beatles
+Led Zeppelin
+Pink Floyd
+AC/DC
+Guns N' Roses
+Red Hot Chili Peppers
+Linkin Park
+Green Day
+Foo Fighters
+Radiohead
+Coldplay
+Imagine Dragons
+OneRepublic
+Maroon 5
+The Weeknd
+Billie Eilish
+Dua Lipa
+Ed Sheeran
+Adele
+Taylor Swift
+Eminem
+Linkin Park
+Rammstein
+Muse
+Arctic Monkeys
+The Killers
+System of a Down
+Slipknot
+Iron Maiden
+Black Sabbath
+Deep Purple
+Scorpions
+Bon Jovi
+Michael Jackson
+Eagles
+Bob Marley
+Daft Punk
+Avicii
+David Guetta
+Calvin Harris
+Kendrick Lamar
+Drake
+Rihanna
+Bruno Mars
+Gorillaz
+Twenty One Pilots
+Måneskin
+Кино | ru
+ДДТ | ru
+Ария | ru
+Мумий Тролль | ru
+Земфира | ru
+Сплин | ru
+Би-2 | ru
+Ленинград | ru
+Баста | ru
+Скриптонит | ru
+Монеточка | ru
+Звери | ru
+Руки Вверх | ru
+Король и Шут | ru
+Гражданская оборона | ru
+Агата Кристи | ru
+Наутилус Помпилиус | ru
+Аквариум | ru
+Любэ | ru
+Валерий Меладзе | ru
+Макс Корж | ru
+Oxxxymiron | ru
+Каста | ru
+Нервы | ru
+Zivert | ru
